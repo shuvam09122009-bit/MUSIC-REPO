@@ -1,5 +1,5 @@
-Pyrogram==2.0.106
-TgCrypto==1.2.5
-py-tgcalls==2.2.9
+Pyrogram
+TgCrypto
+py-tgcalls
 yt-dlp
 python-dotenv
