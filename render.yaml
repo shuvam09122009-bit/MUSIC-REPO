@@ -1,0 +1,22 @@
+services:
+  - type: worker
+    name: sukuna-x-music
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: STRING_SESSION
+        sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: STREAM_URL
+        sync: false
+      - key: FORCE_CHANNEL
+        value: "@youcanplaymusicbyurchoice"
+      - key: CHANNEL_LINK
+        value: "https://t.me/youcanplaymusicbyurchoice"

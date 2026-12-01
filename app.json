@@ -1,0 +1,15 @@
+{
+  "name": "Sukuna X Music",
+  "description": "Telegram group voice-chat music bot",
+  "repository": "",
+  "env": {
+    "API_ID": {"description": "Telegram API ID", "required": true},
+    "API_HASH": {"description": "Telegram API hash", "required": true},
+    "BOT_TOKEN": {"description": "BotFather token", "required": true},
+    "STRING_SESSION": {"description": "Pyrogram assistant user session", "required": true},
+    "OWNER_ID": {"description": "Owner Telegram numeric ID", "required": false},
+    "STREAM_URL": {"description": "Optional radio audio stream URL", "required": false},
+    "FORCE_CHANNEL": {"description": "Required Telegram channel username", "required": false},
+    "CHANNEL_LINK": {"description": "Public invite link for required channel", "required": false}
+  }
+}
